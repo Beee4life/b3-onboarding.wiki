@@ -1,3 +1,3 @@
-Welcome to the b3-onboarding wiki!
+Welcome to the B3: Onboarding wiki!
 
-Testing how this works.
+It's a work in progress...
