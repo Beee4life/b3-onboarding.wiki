@@ -1,4 +1,4 @@
-User feedback is important. You're experiencing an issue, want a new feature, or just want to shout to the mountains about how much you love this plugin ? Here's you can find out howto.
+Your feedback is important. Whether you're experiencing an issue, want a new feature, or just want to shout to the mountains about how much you love this plugin ? Here's you can find out howto.
 
 ## Getting Started
 
