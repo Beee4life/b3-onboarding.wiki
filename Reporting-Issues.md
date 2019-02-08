@@ -1,5 +1,3 @@
-# How to report an issue
-
 * [Search][issues] to see if the issue has already been reported.  You can add additional information to an existing report that may help to resolve the issue.
 * Make sure you are using the latest version of B3: Onboarding as your issue may have already been resolved in an update.
 

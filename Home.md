@@ -1,4 +1,4 @@
-Welcome to the B3: Onboarding wiki!
+## Welcome to the B3: Onboarding wiki!
 
 It's a work in progress...
 

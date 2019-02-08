@@ -1,5 +1,3 @@
-# Meta data
-
 The plugin can possible store the following meta data in `{$wpdb->prefix}options`:
 
 * b3_forgotpass_id (page id)
