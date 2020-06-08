@@ -16,4 +16,3 @@ When reporting an issue, please provide the following information to get the iss
 
 [issues]: ../issues/
 [issue-new]: ../issues/new?title=Issue%3A%20&body=%23%23%20Description%20of%20Problem%0A%0A%0A%0A%23%23%20Details%0A%0A*%20URL%20of%20Page%20exhibiting%20problem%3A%20%0A*%20Browser(s)%20exhibiting%20problem%20(Firefox%2C%20Chrome%2C%20etc.)%3A%20%0A*%20Version%20of%20B3:%20Onboarding%20Installed%3A%20%0A*%20Other%20plugins%20installed%3A%20
-[wp-dl]: http://wordpress.org/download/

@@ -1,5 +1,5 @@
 ## Welcome to the B3: Onboarding wiki!
 
-It's a work in progress...
+This page will not show any info like planned.
 
-This page will be filled with info soon.
+Instead it can (for now) be found on https://b3onboarding.berryplasman.com.
